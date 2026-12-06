@@ -137,6 +137,7 @@ La géométrie repose d'abord sur deux pièces cotées, complétées par une vue
 | Dossier de construction (août 2017) : plan de masse, façades, plans RDC et R+1 au 1/50, coupes AA et BB | Implantation, volumes, niveaux NGF, ouvertures, cloisons, escalier, surfaces habitables | Environ 5 cm à la lecture du 1/50 |
 | Vue aérienne verticale | Bâti voisin, voies, arbres, terrasse, voile d'ombrage | 1 à 2 m |
 | Photos de la rue et du jardin | Teintes, volets, clôtures, abri de jardin, descentes d'eaux pluviales | Indicative, sans cote |
+| Relevés du propriétaire (décembre 2026) | Terrasse 6,00 x 4,00 m, renfoncement de l'entrée 1,20 x 0,60 m, séparateur bois de 1,70 m | Cotes données, priment sur les plans pour ces éléments |
 
 En cas de désaccord, l'ordre de priorité est : coupes, puis plans, puis façades, puis photos. Les photos priment pour l'état réel (couleurs, annexes ajoutées après 2017). Les pièces sources ne sont pas publiées.
 
@@ -169,7 +170,8 @@ flowchart LR
 4. **Terrain :** un plan incliné unique passe par les 4 cotes du terrain naturel du plan de masse (pente d'environ 4 % vers la rue).
 5. **Enveloppe :** chaque façade est une face extérieure et une face intérieure percées aux baies, avec tableaux, dormants et vitrages. Les murs font 36 cm en long pan et 32 cm en pignon.
 6. **Intérieur :** cloisons de 7 cm, portes, escalier à 16 marches et équipements fixes sont implantés d'après les plans au 1/50 ; les hauteurs viennent des coupes AA et BB. Murs, portes et équipements servent aussi d'obstacles pour les contrôles d'aménagement.
-7. **Annexes :** abri de jardin, terrasse, voile d'ombrage et descentes d'eaux pluviales sont placés d'après les photos et la vue aérienne.
+7. **Annexes :** la terrasse mesure 6,00 x 4,00 m (relevé du propriétaire) et couvre toute la largeur de la façade jardin. L'abri de jardin est collé à la clôture et à la haie côté rue Jean-Claude Brialy, et suit l'orientation de la limite, d'environ 11° par rapport à la maison. Les poteaux de la voile d'ombrage sont au sol, juste au-delà du bord de la terrasse. Voile, abri et descentes d'eaux pluviales sont placés d'après les photos et la vue aérienne.
+8. **Entrée :** le renfoncement mesure 1,20 m le long de la façade sur 0,60 m de profondeur ; un séparateur en bois de 1,70 m le prolonge entre l'entrée et la pièce de vie (relevés du propriétaire).
 
 **Modèle solaire**
 
@@ -235,7 +237,8 @@ La maquette est fiable pour l'implantation, les volumes et le soleil. Les détai
 - [ ] **Sens d'ouverture de certaines portes :** cellier et chambre gauche, déduits du dessin au 1/50.
 - [ ] **Volets :** le plan prévoit du bois naturel, les photos montrent du graphite.
 - [ ] **Élément en toiture côté nord-ouest :** panneau photovoltaïque de 1,7 x 0,93 m au plan, mais l'élément paraît plus grand sur la vue aérienne.
-- [ ] **Abri, terrasse et voile :** position et dimensions estimées sur photos, à environ 30 cm près ; hauteurs d'accroche de la voile supposées (2,95 m au mur, 2,35 m aux poteaux).
+- [ ] **Abri et voile :** dimensions de l'abri (2,00 x 2,40 m) et position des poteaux de la voile estimées sur photos, à environ 30 cm près ; hauteurs d'accroche de la voile supposées (2,95 m au mur, 2,35 m aux poteaux).
+- [ ] **Séparateur bois de l'entrée :** longueur de 1,70 m relevée ; hauteur (du sol au plafond) et position (dans l'alignement du renfoncement) supposées.
 - [ ] **Clôtures du fond et de la limite est :** supposées identiques à celle du côté nord-ouest.
 
 **Limites de méthode**
