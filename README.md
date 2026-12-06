@@ -171,7 +171,7 @@ flowchart LR
 5. **Enveloppe :** chaque façade est une face extérieure et une face intérieure percées aux baies, avec tableaux, dormants et vitrages. Les murs font 36 cm en long pan et 32 cm en pignon.
 6. **Intérieur :** cloisons de 7 cm, portes, escalier à 16 marches et équipements fixes sont implantés d'après les plans au 1/50 ; les hauteurs viennent des coupes AA et BB. Murs, portes et équipements servent aussi d'obstacles pour les contrôles d'aménagement.
 7. **Annexes :** la terrasse mesure 6,00 x 4,00 m (relevé du propriétaire) et couvre toute la largeur de la façade jardin. L'abri de jardin est collé à la clôture et à la haie côté rue Jean-Claude Brialy, et suit l'orientation de la limite, d'environ 11° par rapport à la maison. Les poteaux de la voile d'ombrage sont au sol, juste au-delà du bord de la terrasse. Voile, abri et descentes d'eaux pluviales sont placés d'après les photos et la vue aérienne.
-8. **Entrée :** le renfoncement mesure 1,20 m le long de la façade sur 0,60 m de profondeur ; un séparateur en bois de 1,70 m le prolonge entre l'entrée et la pièce de vie (relevés du propriétaire).
+8. **Entrée :** le renfoncement mesure 1,20 m le long de la façade sur 0,60 m de profondeur ; un séparateur en bois de 1,70 m longe la porte d'entrée à droite en entrant, de la façade vers l'escalier, et isole l'entrée de la pièce de vie (relevés du propriétaire).
 
 **Modèle solaire**
 
@@ -238,7 +238,7 @@ La maquette est fiable pour l'implantation, les volumes et le soleil. Les détai
 - [ ] **Volets :** le plan prévoit du bois naturel, les photos montrent du graphite.
 - [ ] **Élément en toiture côté nord-ouest :** panneau photovoltaïque de 1,7 x 0,93 m au plan, mais l'élément paraît plus grand sur la vue aérienne.
 - [ ] **Abri et voile :** dimensions de l'abri (2,00 x 2,40 m) et position des poteaux de la voile estimées sur photos, à environ 30 cm près ; hauteurs d'accroche de la voile supposées (2,95 m au mur, 2,35 m aux poteaux).
-- [ ] **Séparateur bois de l'entrée :** longueur de 1,70 m relevée ; hauteur (du sol au plafond) et position (dans l'alignement du renfoncement) supposées.
+- [ ] **Séparateur bois de l'entrée :** longueur (1,70 m) et position (à droite de la porte, entre la porte et l'escalier) relevées ; hauteur (du sol au plafond) supposée.
 - [ ] **Clôtures du fond et de la limite est :** supposées identiques à celle du côté nord-ouest.
 
 **Limites de méthode**
